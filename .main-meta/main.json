@@ -3,7 +3,7 @@
     "category": "com.microchip.ide.project",
     "content": {
         "metaDataVersion": "1.3.0",
-        "name": "com.microchip.mplabx.project.attiny1614-mcu-sample-kit1-get-start-mplab-mcc",
+        "name": "com.microchip.mcu.mplabx.project.attiny1614-mcu-sample-kit1-get-start-mplab-mcc",
         "version": "1.0.0",
         "displayName": "Getting Started with the tinyAVR Microcontroller using the MCU Sample Kit 1",
         "projectName": "attiny1614-mcu-sample-kit1-get-start-mplab-mcc",
