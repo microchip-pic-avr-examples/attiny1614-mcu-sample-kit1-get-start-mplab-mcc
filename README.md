@@ -30,11 +30,11 @@ More details and code examples on the PIC18F26Q71 can be found at the following 
 
 
 ## Hardware Used
-- [MCU Sample Kit 1](https://www.microchip.com/en-us/development-tool/bb37z60a) - TinyAVR_14P Breakout Board
+- [MCU Sample Kit 1](https://www.microchip.com/en-us/development-tool/bb37z60a) - tinyAVR_14P Breakout Board
 <br><img src="images/mcu-sample-kit.png" width="500">
 - [MPLAB PICkit™ 4 In-Circuit Debugger](https://www.microchip.com/en-us/development-tool/pg164140) or any Programmers/Debuggers
 <br><img src="images/pickit.png" width="300">
-- USB-to-UART Bridge
+- USB-to-UART bridge
 <br><img src="images/usb_to_uart.png" width="300">
 - Resistor - 1 kΩ (LED current limiting)
 <br><img src="images/1k_resistor.png" width="200">
@@ -54,7 +54,7 @@ To ensure reliable detection of switch presses, a debouncing mechanism is implem
  0 (TCA0). Once the TCA0 intterupt is triggered, the state of the switch is verified to determine if the pressed state is maintained.
 
 ## Setup
-The following peripheral configurations are set up using MPLAB® Code Configurator (MCC) Melody for the ATTINY1614:
+The following peripheral configurations are set up using MPLAB Code Configurator (MCC) Melody for the ATTINY1614:
 1. TCA0:
     - Clock Select: System Clock/1024
     - Requested Period: 0.02s
@@ -86,13 +86,13 @@ The following peripheral configurations are set up using MPLAB® Code Configurat
 
 ## Hardware Setup 
 - Place the MCU Sample Kit 1 (ATTINY1614 MCU) on the breadboard
-- MPLAB® PICkit™ 4 allows the In-Circuit Debugger/Programmer to be used for debugging and programming the application
+- MPLAB PICkit 4 allows the In-Circuit Debugger/Programmer to be used for debugging and programming the application
 
-<b>Note:</b> The MCU Sample Kit 1 (ATTINY1614 MCU) does not have a built-in debugger, so the MPLAB® PICkit™ 4 is used for programming the application.
-- Connect the MPLAB® PICkit™ 4 to the programming header (J42) on the MCU Sample Kit 1 (ATTINY1614 MCU)
-- Connect the MPLAB® PICkit™ to the host PC
+<b>Note:</b> The MCU Sample Kit 1 (ATTINY1614 MCU) does not have a built-in debugger, so the MPLAB PICkit 4 is used for programming the application.
+- Connect the MPLAB PICkit 4 to the programming header (J42) on the MCU Sample Kit 1 (ATTINY1614 MCU)
+- Connect the MPLAB PICkit to the host PC
 - Connect the user LED to pin PA4 and the switch to pin PA7 on the breadboard
-- Establish the connection between the USB-to-UART Bridge and the MCU Sample Kit 1 (ATTINY1614 MCU) on the breadboard using the following connections:
+- Establish the connection between the USB-to-UART bridge and the MCU Sample Kit 1 (ATTINY1614 MCU) on the breadboard using the following connections:
 
     - TX to PB3
     - RX to PB2
@@ -107,11 +107,11 @@ The figure below shows the assembly used for this project.
 
 ## Demo
 - Open the [MPLAB Data Visualizer](https://www.microchip.com/en-us/tools-resources/debug/mplab-data-visualizer) terminal
-- Identify the USB-to-UART Bridge COM port and set the baud rate to 115200
+- Identify the USB-to-UART bridge COM port and set the baud rate to 115200
 - The LED toggles continuously on every time-out
 - The default periodicity of the time-out is 500 ms
 <br><img src="images/toggle-500ms.png" width="600">
-- Press the switch to change the default periodicity of the time-out to one second. Also, the LED toggling rate is displayed on the serial terminal
+- Press the switch to change the default periodicity of the time-out to 1s. Also, the LED toggling rate is displayed on the serial terminal
 <br><img src="images/toggling.png" width="600">
 - Every subsequent pressing of the switch changes the periodicity of the time-out to 1s, 2s, 4s, and back to 500 ms in cyclic order
 
