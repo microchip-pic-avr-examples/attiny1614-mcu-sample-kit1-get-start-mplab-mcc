@@ -19,20 +19,20 @@ This example is also available for the PIC18F Q71 microcontroller included in th
 
 More details and code examples on the PIC18F26Q71 can be found at the following links:
 
--   [ATTINY1614 Product Page](https://www.microchip.com/en-us/product/attiny1614)
+-   [ATTINY1614 Product Page](https://www.microchip.com/en-us/product/attiny1614?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_attiny1614&utm_content=attiny1614-mcu-sample-kit1-get-start-mplab-mcc-github&utm_bu=MCU08)
 -   [ATTINY1614 Resources on Discover](https://mplab-discover.microchip.com/v2?dsl=ATTINY1614)
 
 ## Software Used
-- [MPLAB X IDE v6.25](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide) or newer
-- [MPLAB Code Configurator (MCC) Plugin v5.6.2](https://www.microchip.com/en-us/tools-resources/configure/mplab-code-configurator) or newer
-- [MPLAB XC8 Compiler v3.10](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers/xc8) or newer
+- [MPLAB X IDE v6.25](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_attiny1614&utm_content=attiny1614-mcu-sample-kit1-get-start-mplab-mcc-github&utm_bu=MCU08) or newer
+- [MPLAB Code Configurator (MCC) Plugin v5.6.2](https://www.microchip.com/en-us/tools-resources/configure/mplab-code-configurator?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_attiny1614&utm_content=attiny1614-mcu-sample-kit1-get-start-mplab-mcc-github&utm_bu=MCU08) or newer
+- [MPLAB XC8 Compiler v3.10](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_attiny1614&utm_content=attiny1614-mcu-sample-kit1-get-start-mplab-mcc-github&utm_bu=MCU08) or newer
 - [ATtiny_DFP 3.3.272](https://packs.download.microchip.com/) or newer
 
 
 ## Hardware Used
-- [MCU Sample Kit 1](https://www.microchip.com/en-us/development-tool/bb37z60a) - tinyAVR_14P Breakout Board
+- [MCU Sample Kit 1](https://www.microchip.com/en-us/development-tool/BB37Z60A?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_attiny1614&utm_content=attiny1614-mcu-sample-kit1-get-start-mplab-mcc-github&utm_bu=MCU08) - tinyAVR_14P Breakout Board
 <br><img src="images/mcu-sample-kit.png" width="500">
-- [MPLAB PICkit™ 4 In-Circuit Debugger](https://www.microchip.com/en-us/development-tool/pg164140) or any Programmers/Debuggers
+- [MPLAB PICkit™ 4 In-Circuit Debugger](https://www.microchip.com/en-us/development-tool/PG164140?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_attiny1614&utm_content=attiny1614-mcu-sample-kit1-get-start-mplab-mcc-github&utm_bu=MCU08) or any Programmers/Debuggers
 <br><img src="images/pickit.png" width="300">
 - USB-to-UART bridge
 <br><img src="images/usb_to_uart.png" width="300">
@@ -106,7 +106,7 @@ The figure below shows the assembly used for this project.
 
 
 ## Demo
-- Open the [MPLAB Data Visualizer](https://www.microchip.com/en-us/tools-resources/debug/mplab-data-visualizer) terminal
+- Open the [MPLAB Data Visualizer](https://www.microchip.com/en-us/tools-resources/debug/mplab-data-visualizer?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_attiny1614&utm_content=attiny1614-mcu-sample-kit1-get-start-mplab-mcc-github&utm_bu=MCU08) terminal
 - Identify the USB-to-UART bridge COM port and set the baud rate to 115200
 - The LED toggles continuously on every time-out
 - The default periodicity of the time-out is 500 ms
